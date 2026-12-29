@@ -12,3 +12,5 @@
 | **Puce** | nRF5340 · ESP32-S3 | Capteurs I²C, RTC externe, écran tactile. |
 
 *Le tableau se lit de bas en haut, comme une pile.*
+
+Un projet, une question ? Écris-moi sur [LinkedIn](https://www.linkedin.com/in/nicolas-moreau-015033360).
